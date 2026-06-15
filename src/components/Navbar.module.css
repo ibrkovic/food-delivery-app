@@ -1,0 +1,77 @@
+.navbar {
+  padding: 10px 20px;
+  background: linear-gradient(135deg, #ff6b35 0%, #ff8c5a 100%);
+  display: flex;
+  gap: 20px;
+  align-items: center;
+  flex-wrap: wrap;
+  border-radius: 20px;
+  margin: 10px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  border: 1px solid rgba(255, 255, 255, 0.2);
+}
+
+.logo {
+  color: white;
+  text-decoration: none;
+  font-size: 20px;
+  font-weight: bold;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  filter: drop-shadow(0 2px 4px rgba(0, 0, 0, 0.2));
+}
+
+.logoImage {
+  height: 38px;
+  width: auto;
+  border-radius: 12px;
+  background-color: white;
+  padding: 4px;
+  transition: transform 0.2s;
+}
+
+.logoImage:hover {
+  transform: scale(1.05);
+}
+
+.navLink {
+  color: white;
+  text-decoration: none;
+}
+
+.navLink:hover {
+  text-decoration: underline;
+}
+
+.userSection {
+  margin-left: auto;
+}
+
+.userName {
+  color: white;
+  margin-right: 15px;
+}
+
+.logoutBtn {
+  padding: 5px 10px;
+  cursor: pointer;
+  background-color: white;
+  color: #ff6b35;
+  border: none;
+  border-radius: 4px;
+  font-weight: bold;
+}
+
+.logoutBtn:hover {
+  background-color: #f0f0f0;
+}
+
+.loginLink {
+  color: white;
+  text-decoration: none;
+}
+
+.loginLink:hover {
+  text-decoration: underline;
+}
